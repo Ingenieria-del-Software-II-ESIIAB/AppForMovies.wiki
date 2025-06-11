@@ -1,0 +1,10 @@
+# Introduction
+For the development of APP for Movies different technologies have been used, in the following interesting introductions to them are provided:
+- [Web API](/Build-web-applications-with-Blazor/Web-API): tutorials for creating a web API.
+- [Blazor](/Build-web-applications-with-Blazor/Blazor:-developing-dynamic-web-applications): tutorials for creating a dynamic and interactive web application.
+- [Web technologies](/Build-web-applications-with-Blazor/Web-technologies): HTML, BootStrap, etc.
+
+# About Visual Studio
+## dotnet sln
+The dotnet sln command provides a convenient way to list and modify projects in a solution file.
+[understand commmands.bat ](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-sln)
