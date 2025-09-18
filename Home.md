@@ -1,8 +1,8 @@
 # Introduction
 For the development of APP for Movies different technologies have been used, in the following interesting introductions to them are provided:
-- [Web API](https://github.com/Ingenieria-del-Software-II-ESIIAB/AppForMovies/wiki/Blazor:-developing-dynamic-web-applications): tutorials for creating a web API.
-- [Blazor](/Build-web-applications-with-Blazor/Blazor:-developing-dynamic-web-applications): tutorials for creating a dynamic and interactive web application.
-- [Web technologies](/Build-web-applications-with-Blazor/Web-technologies): HTML, BootStrap, etc.
+- [Web API](https://github.com/Ingenieria-del-Software-II-ESIIAB/AppForMovies/wiki/Web-API): tutorials for creating a web API.
+- [Blazor](https://github.com/Ingenieria-del-Software-II-ESIIAB/AppForMovies/wiki/Blazor:-developing-dynamic-web-applications): tutorials for creating a dynamic and interactive web application.
+- [Web technologies](https://github.com/Ingenieria-del-Software-II-ESIIAB/AppForMovies/wiki/Web-technologies): HTML, BootStrap, etc.
 
 # About Visual Studio
 ## dotnet sln
