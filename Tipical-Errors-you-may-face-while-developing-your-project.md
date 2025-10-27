@@ -1,7 +1,18 @@
 # A network-related or instance-specific error occurred while establishing a connection to SQL Server
 When connecting to a SQL Server instance, you may encounter one or more [error messages](https://learn.microsoft.com/en-us/troubleshoot/sql/database-engine/connect/network-related-or-instance-specific-error-occurred-while-establishing-connection#common-sql-server-connection-error-messages). This [article](https://learn.microsoft.com/en-us/troubleshoot/sql/database-engine/connect/network-related-or-instance-specific-error-occurred-while-establishing-connection) explains how to collect the necessary information to diagnose these issues and outlines a structured troubleshooting approach to help you resolve these issues, starting with basic checks and moving on to more advanced techniques.
 
-# SqlException: Logon failed for login due to trigger execution
+## Error while attempting to run SqlServer
+
+1. Run the **Registry Editor** as Administrator.
+1. Navigate to: Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\stornvme\Parameters\Device
+1. Select Edit > New > **Multi-String Value (Valor de Cadena Múltiple)**, and name it: **ForcedPhysicalSectorSizeInBytes**
+1. Right-click on the name you have created and select **Modify**, then enter: **4095** in the field **Value data (Información del Valor)**.
+1. Click OK and close the Registry Editor.
+1. Reboot the machine.
+
+
+
+## SqlException: Logon failed for login due to trigger execution
 ###  Error 17892
 
 
