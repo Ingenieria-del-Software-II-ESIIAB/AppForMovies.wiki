@@ -3,6 +3,7 @@ When connecting to a SQL Server instance, you may encounter one or more [error m
 
 ## Error while attempting to run SqlServer
 
+This error can happen while running Visual Studio 2022 on Windows 11, because the size of the physical sector of the Hard Disk is not supported by SqlServer. Follow the next steps to solve it:
 1. Run the **Registry Editor** as Administrator.
 1. Navigate to: Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\stornvme\Parameters\Device
 1. Select Edit > New > **Multi-String Value (Valor de Cadena Múltiple)**, and name it: **ForcedPhysicalSectorSizeInBytes**
