@@ -1,7 +1,7 @@
 # A network-related or instance-specific error occurred while establishing a connection to SQL Server
 When connecting to a SQL Server instance, you may encounter one or more [error messages](https://learn.microsoft.com/en-us/troubleshoot/sql/database-engine/connect/network-related-or-instance-specific-error-occurred-while-establishing-connection#common-sql-server-connection-error-messages). This [article](https://learn.microsoft.com/en-us/troubleshoot/sql/database-engine/connect/network-related-or-instance-specific-error-occurred-while-establishing-connection) explains how to collect the necessary information to diagnose these issues and outlines a structured troubleshooting approach to help you resolve these issues, starting with basic checks and moving on to more advanced techniques.
 
-## Error while attempting to run SqlServer
+# Error while attempting to run SqlServer
 
 This error can happen while running Visual Studio 2022 on Windows 11, because the size of the physical sector of the Hard Disk is not supported by SqlServer. 
 First, check the size of the physical sector of your Hard Disk in the command line (cmd):
@@ -18,8 +18,8 @@ If it is higher than 4095, follow the next steps to solve it:
 
 
 
-## SqlException: Logon failed for login due to trigger execution
-###  Error 17892
+# SqlException: Logon failed for login due to trigger execution
+##  Error 17892
 
 
 ```
